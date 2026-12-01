@@ -37,6 +37,8 @@ I photograph tropical orchids in the greenhouses of the Botanical Garden Basel (
 contact sheets — and each time rewrote the same file handling, sliders and export.
 This skeleton is that common part, extracted.
 
+**Pre-existing code:** Enfoque is based on an earlier focus-peaking tool I wrote in 2025; it was rebuilt on the new skeleton during the hackathon. All other code was written after Oct 30, 2026.
+
 ## How Kiro was used
 
 See `.kiro/` — steering (product, tech, structure), the spec (requirements, design, tasks) and hooks.
